@@ -1,2 +1,27 @@
-# final-exam-review
-A Codex skill for source-grounded final exam review, practice questions, and coverage checks.
+# Final Exam Review｜期末复习 Skill
+
+把老师给的重点、课堂 PPT 和历年真题整理成分章讲义、可独立作答的仿真题库和答案。覆盖所有已确认的考点，同时用真题校准题型与设问，不把模拟卷冒充真题。
+
+**[完整流程（SKILL.md）](SKILL.md)** · **[星级、冲突处理与验收规则](references/acceptance.md)**
+
+## 安装到 Codex
+
+1. 在 GitHub 选择 **Code → Download ZIP**。解压后把目录改名为 **final-exam-review**，保留 SKILL.md 和 references/acceptance.md。
+2. 把整个目录放到个人技能目录。Windows：**%USERPROFILE%/.agents/skills/**；macOS / Linux：**~/.agents/skills/**。只用于一个项目时，可放到该项目的 **.agents/skills/**。确认没有多嵌套一层，最终路径应以 **skills/final-exam-review/SKILL.md** 结尾。
+3. 在 Codex 对话里输入 **$final-exam-review**。技能列表没有刷新时可重启 Codex。[Codex 技能官方说明](https://learn.chatgpt.com/docs/build-skills)
+
+## 使用示例
+
+> $final-exam-review 请根据我提供的本课程老师划定的范围、重点、课堂 PPT 和历年真题，先列资料和待确认项，再按章做讲义、题库、独立解析和覆盖表。课本只作知识参考。已有成果先检查再续做，不要覆盖原件。
+
+## 主流程
+
+1. **归档、确定范围**：老师明确给出的本次范围优先。归属不清或范围有缺口的，显式标为待确认。
+2. **建立两张表**：逐份阅读已确认的资料，列知识点及范围依据；逐卷记录真题的年份、题号、题型、设问和可见分值。
+3. **先给考点定星**：复习证据优先级为 **真题 > 老师划定的重点资料 > 课堂 PPT**。课本只解释已纳入的知识点，不划范围、不提高星级。
+4. **按真题形式出题**：每个已确认的考点都有题可练，四、五星考点同时配典型题和实质变式；给题目单独标星，题目与解析分开。
+5. **验收和续做**：讲义按章保存，以覆盖表分别检查考点覆盖和题型仿真。缺真题或扫描页读不清时列出缺口，不声称已全覆盖。
+
+**交付**：资料清单、真题题型分析、分章讲义、题库、独立答案与解析、覆盖验收表。证据充足时可另留一份没有混进题库的限时模拟卷。
+
+本仓库只有可复用的技能说明与验收规则，不包含课件、课本、试卷、复习笔记或个人数据。
