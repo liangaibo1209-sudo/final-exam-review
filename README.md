@@ -1,18 +1,20 @@
 # Final Exam Review｜期末复习 Skill
 
-把老师给的重点、课堂 PPT 和历年真题整理成分章讲义、可独立作答的仿真题库和答案。覆盖所有已确认的考点，同时用真题校准题型与设问，不把模拟卷冒充真题。
+把老师给的重点、课堂 PPT 和历年真题整理成分章讲义、可独立作答的仿真题库和答案。覆盖所有已确认的考点，同时用真题校准题型与设问，不把模拟卷冒充真题。也可单独制作基础、进阶两套押题卷，不需要重做已有讲义和题库。
 
-**[完整流程（SKILL.md）](SKILL.md)** · **[星级、冲突处理与验收规则](references/acceptance.md)**
+**[完整流程（SKILL.md）](SKILL.md)** · **[星级、冲突处理与验收规则](references/acceptance.md)** · **[押题卷流程](references/prediction-papers.md)**
 
 ## 安装到 Codex
 
-1. 在 GitHub 选择 **Code → Download ZIP**。解压后把目录改名为 **final-exam-review**，保留 SKILL.md 和 references/acceptance.md。
+1. 在 GitHub 选择 **Code → Download ZIP**。解压后把目录改名为 **final-exam-review**，保留 SKILL.md 和整个 references 目录。
 2. 把整个目录放到个人技能目录。Windows：**%USERPROFILE%/.agents/skills/**；macOS / Linux：**~/.agents/skills/**。只用于一个项目时，可放到该项目的 **.agents/skills/**。确认没有多嵌套一层，最终路径应以 **skills/final-exam-review/SKILL.md** 结尾。
 3. 在 Codex 对话里输入 **$final-exam-review**。技能列表没有刷新时可重启 Codex。[Codex 技能官方说明](https://learn.chatgpt.com/docs/build-skills)
 
 ## 使用示例
 
 > $final-exam-review 请根据我提供的本课程老师划定的范围、重点、课堂 PPT 和历年真题，先列资料和待确认项，再按章做讲义、题库、独立解析和覆盖表。按实际课本章序推进，请在开始前让我选择按章或按整科；课本只作顺序和知识参考，不决定出题范围。看图题请把图放在题干旁。全部章节完成后参考我提供的笔记样例重整讲义，分别导出讲义和题库 PDF。已有成果先检查再续做，不要覆盖原件。
+
+> $final-exam-review 请按已核实的真题题型、问法和分值，出 A 基础卷、B 进阶卷，并单独附解析与评分。使用我给的本次考试范围，缺依据的格式标为建议。
 
 ## 主流程
 
